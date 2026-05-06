@@ -1,0 +1,1 @@
+# adekol.html
